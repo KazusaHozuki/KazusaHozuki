@@ -1,8 +1,8 @@
 # Hi, I'm Kazusa Hozuki 👋
 
--A high school student from China. 
--A tech otaku who loves anime, such as *Yuru Camp*, *Yama no Susume*, *Sorairo Utility*, and more.
--My anime reviews are here: https://bangumi.tv/user/hozuki_kazusa
+- A high school student from China. 
+- A tech otaku who loves anime, such as *Yuru Camp*, *Yama no Susume*, *Sorairo Utility*, and more.
+- My anime reviews are here: https://bangumi.tv/user/hozuki_kazusa
 
 ## 🧑‍💻 About Me
 
